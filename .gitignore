@@ -1,0 +1,16 @@
+# Derleme çıktıları
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Gizli bilgiler (API anahtarı vb.)
+*.env
+appsettings.local.json
+
+# Uygulamadan kaydedilen kişisel sohbetler
+*.sohbet.json
